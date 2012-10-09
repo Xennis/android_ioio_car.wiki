@@ -27,7 +27,7 @@ More information: [GSMArena.com](http://www.gsmarena.com/vodafone_858_smart-3955
 
 ## IOIO for Android
 
-_IOIO for Android (DEV-10748)_ by  [Ytai Ben-Tsvi](https://github.com/ytai) and (https://www.sparkfun.com/)[https://www.sparkfun.com/]
+_IOIO for Android (DEV-10748)_ by  [Ytai Ben-Tsvi](https://github.com/ytai) and [SparkFun Electronics](https://www.sparkfun.com/)
 
 More information:  [IOIO Documentation](https://github.com/ytai/ioio/wiki)
 
