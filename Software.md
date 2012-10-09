@@ -4,7 +4,7 @@
   <tr>
     <th>Software</th>
     <th>Version</th>
-    <th>Typ</th>
+    <th>Platform</th>
     <th>Developer</th>
     <th>Download</th>
   </tr>
