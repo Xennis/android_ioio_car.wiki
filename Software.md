@@ -25,15 +25,36 @@
   <tr>
     <td><a href="https://github.com/ytai/ioio/wiki/Downloads">IOIO Application Image Bundle</a></td>
     <td>3.26</td>
-    <td>Smartphone</td>
+    <td>Android</td>
     <td><a href="https://github.com/ytai">Ytai Ben-Tsvi</a></td>
     <td><a href="https://github.com/ytai/ioio/wiki/Downloads">GitHub - ytai</a></td>
   </tr>
   <tr>
     <td><a href="https://github.com/ytai/ioio/wiki/The-IOIO-Manager-Application">IOIO Manager</a></td>
     <td>1.3</td>
-    <td>Smartphone</td>
+    <td>Android</td>
     <td><a href="https://play.google.com/store/apps/developer?id=Ytai+Ben-Tsvi">Ytai Ben-Tsvi</a></td>
     <td><a href="https://play.google.com/store/apps/details?id=ioio.manager">Google Play</a></td>
+  </tr>
+</table>
+
+## Added
+
+<table>
+  <tr>
+    <th>Software</th>
+    <th>Version</th>
+    <th>Platform</th>
+    <th>Description</th>
+    <th>Source</th>
+    <th>Download</th>
+  </tr>
+  <tr>
+    <td>AIC Controller</td>
+    <td>pre-alpha</td>
+    <td>Android</td>
+    <td>App to control car</td>
+    <td><a href="/Xennis/android_ioio_car/tree/master/software/applications/CarController">CarController</td>
+    <td>-</td>
   </tr>
 </table>
