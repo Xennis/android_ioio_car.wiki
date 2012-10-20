@@ -51,10 +51,35 @@
   </tr>
   <tr>
     <td>AIC Controller</td>
-    <td>pre-alpha</td>
+    <td>alpha</td>
     <td>Android</td>
     <td>App to control car</td>
-    <td><a href="/Xennis/android_ioio_car/tree/master/software/applications/CarController">CarController</td>
+    <td><a href="/Xennis/android_ioio_car/tree/master/software/applications/AIC_Controller">AIC_Controller</td>
     <td>-</td>
+  </tr>
+</table>
+
+### AIC Controller
+
+<table>
+  <tr>
+    <th>IOIO Pin</th>
+    <th>Function</th>
+  </tr>
+  <tr>
+    <td>41</td>
+    <td>forward</td>
+  </tr>
+  <tr>
+    <td>42</td>
+    <td>backward</td>
+  </tr>
+  <tr>
+    <td>43</td>
+    <td>left</td>
+  </tr>
+  <tr>
+    <td>44</td>
+    <td>right</td>
   </tr>
 </table>
